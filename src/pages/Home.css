@@ -1,0 +1,132 @@
+.landing {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 20px 16px 36px;
+}
+
+.hero {
+	background: #fff;
+	padding: 22px;
+	border: 1px solid #e7e7e7;
+	border-radius: 4px;
+	margin-bottom: 18px;
+}
+
+.hero-tag {
+	font-size: 12px;
+	color: #555;
+	margin-bottom: 8px;
+}
+
+.hero h2 {
+	font-size: 30px;
+	margin-bottom: 10px;
+}
+
+.hero p {
+	color: #4a4a4a;
+}
+
+.land {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 20px 16px 36px;
+}
+
+.her {
+	background: url('https://img.magnific.com/free-vector/v915-red-blue_53876-174923.jpg?semt=ais_hybrid&w=740&q=80');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+
+	padding: 22px;
+	border: 1px solid #e7e7e7;
+	border-radius: 4px;
+	margin-bottom: 18px;
+
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-direction: row;
+
+	height: 400px;
+}
+
+.her h2 {
+	font-size: 30px;
+	margin-bottom: 10px;
+}
+
+.her p {
+	color: #4a4a4a;
+}
+.tags{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	flex-wrap: wrap;
+}
+
+.img{
+	width: 330px;
+	height: 400px;
+}
+
+.tags span{
+	margin-right: 150px;
+}
+
+.lan {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 20px 16px 36px;
+}
+
+.he {
+	padding: 22px;
+	border: 1px solid #e7e7e7;
+	border-radius: 12px;
+	margin-bottom: 18px;
+
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-direction: column;
+
+	height: 400px;
+	background-color: rgb(29, 58, 88);
+}
+
+.tag{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	flex-wrap: wrap;
+}
+
+.contact-page {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 20px 16px 36px;
+}
+
+.contact-grid {
+	display: flex;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 14px;
+	margin-bottom: 14px;
+}
+
+.contact-card {
+	background: #fff;
+	border: 1px solid #e7e7e7;
+	border-radius: 4px;
+	padding: 16px;
+	margin-top: -10px; 
+}
+
+.he h1{
+	color: white;
+}
